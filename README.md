@@ -24,8 +24,7 @@ This is where I share my projects, experiments, and things I learn along the way
 ---
 
 ## Featured projects
-
-Health care 
+## Health care 
 <img width="775" height="1366" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/55ad0f11-92e7-4733-94f6-1bb7e19a4708" />
 
 ## Tech Stack used for health care project 
@@ -39,8 +38,9 @@ Health care
 
 
 ##campus site 
-campus site 
+
 <img width="905" height="332" alt="Screenshot 2026-12-13 143520" src="https://github.com/user-attachments/assets/ad2d5581-64d7-440f-b813-947059def96b" />
+
 ## System Workflow
 
 Smart Campus connects students, administrators, and maintenance staff through a centralized Express.js and MongoDB backend secured with JWT authentication.
